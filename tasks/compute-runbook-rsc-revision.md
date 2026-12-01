@@ -1,7 +1,7 @@
 # Compute runbook: RSC revision Phase 1 (C1-C6) on one rented box
 
-Rewritten 2026-09-26 for the phased plan (`tasks/todo.md`, Phase 1). The previous three-item
-runbook is kept verbatim in `tasks/compute-runbook-rsc-revision-archive-2026-09-26.md`.
+Rewritten 2026-09-26 for the phased revision plan (Phase 1); the earlier three-item runbook is in
+the repository history.
 
 Everything in Phase 1 runs on **one** vast.ai box, driven by two scripts:
 
@@ -244,7 +244,6 @@ every ~8 s (vast's gateway throttles).
 - [ ] Provenance: `results/revision/box_logs/setup/readiness.json` and `freeze-<env>.txt` record the
       box envs (python, torch, CUDA, every pin). The DAS names them. Promote a freeze to
       `envs/lock-<model>-<date>.txt` only if it differs from the August lock on a science package.
-- [ ] Tick C1-C6 in `tasks/todo.md`; add anything surprising to `tasks/lessons.md`.
 
 ## 8. Known traps
 

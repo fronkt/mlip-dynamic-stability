@@ -34,5 +34,5 @@ jobs:
         run: python scripts/build_esi_tables.py --check
 
       # The results/ manifest check (python scripts/make_manifest.py --check --strict) is added back
-      # at deposition (tasks/todo.md P5): while the revision is still producing results it would fail
+      # at deposition: while the revision is still producing results it would fail
       # on every push that adds one.

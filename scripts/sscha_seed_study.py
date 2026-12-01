@@ -365,7 +365,7 @@ def lock_check(model: str, installed: dict) -> dict:
 
 def cpu_budget() -> dict:
     """CPUs this container may use. On vast.ai, nproc and os.cpu_count() report the host;
-    the cgroup quota is the real budget (tasks/todo.md, Phase 1)."""
+    the cgroup quota is the real budget."""
     info = {"os_cpu_count": os.cpu_count(), "affinity": None, "cgroup_quota": None}
     try:
         info["affinity"] = len(os.sched_getaffinity(0))

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Provision one rented vast.ai box for the RSC-revision compute (tasks/todo.md Phase 1, C1-C6).
+# Provision one rented vast.ai box for the RSC-revision compute (revision Phase 1, C1-C6; see tasks/compute-runbook-rsc-revision.md).
 #
 # The August re-measurement ran in five pinned environments (envs/lock-<model>-2026-08-17.txt) and
 # the revision numbers are only comparable to the deposited ones if they run in the same five. So

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Orchestrate the RSC-revision compute on one rented box (tasks/todo.md Phase 1, C1-C6).
+# Orchestrate the RSC-revision compute on one rented box (revision Phase 1, C1-C6; see tasks/compute-runbook-rsc-revision.md).
 #
 # Launch ONCE, inside tmux, after setup_rsc_box.sh has printed READY:
 #   tmux new-session -d -s rsc 'bash /root/mlip-dynamic-stability/scripts/box/run_rsc_revision.sh run'

@@ -12,7 +12,7 @@ honestly. Specifically it
     no arrangement of five models can reach conventional significance;
   * recomputes the headline tables with and without ORB-v2 (Referee 3's item 5).
 
-Revision plan S1-S4 (tasks/todo.md Phase 2) adds four blocks, each with and without ORB-v2:
+Revision plan S1-S4 (Phase 2) adds four blocks, each with and without ORB-v2:
 
   * ``h2_clustered``  -- the H2 transfer asymmetry at every ladder T, tested by system, with
     per-system counts, a leave-one-system-out table and the shared-screen-error split;
@@ -849,7 +849,7 @@ def main() -> None:
             for tag, excl in [("all_models", ()), ("excl_orb_v2", ("orb_v2",))]
         },
         "orb_split": orb_split(df),
-        # revision plan S1-S4 (tasks/todo.md Phase 2)
+        # revision plan S1-S4 (Phase 2)
         "h2_clustered": h2_clustered(df),
         "bcc_agreement": bcc_agreement(df),
         "orb_split_s3": orb_split_s3(df, args.n_perm, args.seed),

@@ -273,7 +273,7 @@ def open_own_process(word):
     starts at the same moment. The handle is opened immediately so the PID cannot be recycled.
 
     The finally clauses that quit Word never run if this Python is killed outright (taskkill, a
-    closed console, an agent's turn ending), and the invisible Word then runs until logoff. So
+    closed console, a parent process exiting), and the invisible Word then runs until logoff. So
     Word is also put in a job object that kills it when the job's last handle closes, which
     Windows does when this process ends, however it ends. If Windows refuses, the build goes on
     without that guarantee and says so.

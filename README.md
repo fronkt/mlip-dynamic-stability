@@ -92,8 +92,8 @@ results/ledger.parquet   # the per-unit results ledger
 results/*.json, *.md     # derived statistics (stats_hardening, screen_sensitivity, estimator_noise)
 results/figures/         # paper figures, 600 dpi PNG and TIFF; upload/ holds numbered copies
 paper/                   # manuscript and ESI sources, TOC entry
-docs/                    # process notes, the original research brief, run logs
-tasks/                   # working notes, plans and audits
+docs/                    # the original research brief, run logs
+tasks/                   # pre-registrations, the August 2026 audit, the revision compute runbook
 ```
 
 ## Reproduce

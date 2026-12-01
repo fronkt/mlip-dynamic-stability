@@ -121,7 +121,7 @@ T_SCREEN = (50.0, 100.0, 300.0, 600.0, 900.0)
 METALLIC_KLASS = {"bcc-metal"}
 METALLIC_EXTRA = {"cu_fcc"}
 
-# C1 units (tasks/todo.md) for the plan's C3b job count only; c3b-inputs reads what C1 wrote.
+# C1 units (revision plan) for the plan's C3b job count only; c3b-inputs reads what C1 wrote.
 C1_UNITS = (("batio3_cubic", "mace_mp0", 100.0), ("zro2_cubic", "mace_mp0", 100.0),
             ("zr_bcc", "mattersim", 50.0), ("srtio3_cubic", "mace_mp0", 600.0))
 SSCHA_SUPERCELL = (2, 2, 2)

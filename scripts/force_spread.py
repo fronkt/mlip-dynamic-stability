@@ -185,7 +185,7 @@ SMOKE_TEMPS = (100.0, 300.0)
 SMOKE_N_CONFIGS = 2
 
 # CODATA 2018. Two unit paths are kept deliberately separate (J*s for the variance, eV*s for
-# the Bose factor) because mixing them is the trap recorded in tasks/lessons.md (2026-06-21).
+# the Bose factor) because mixing them is a known trap.
 HBAR_JS = 1.054571817e-34
 HBAR_EVS = 6.582119569e-16
 KB_EVK = 8.617333262e-5

@@ -1585,7 +1585,6 @@ Materials Project. Computational resources were provided by commercial cloud GPU
 research received no specific grant from any funding agency in the public, commercial, or
 not-for-profit sectors.
 
-<!-- AI-use statement: the author's own wording exactly as submitted in the first-revision .docx (2026-10-10); unchanged in the second revision (author's decision, 2026-10-21). -->
 *Use of AI tools.* The author used a large language model (Claude, Anthropic), through the Claude
 Fable 5.1 and Opus 5.5, under the author’s direction, to cross-check the statistical analyses and
 internal audits described in the ESI, and to edit and review text. All code, data and results are
